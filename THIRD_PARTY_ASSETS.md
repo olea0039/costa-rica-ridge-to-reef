@@ -12,6 +12,8 @@ All listed photographs were downloaded from Wikimedia Commons, resized to WebP a
 - `penca.webp` — “Penca beach, Guanacaste, Costa Rica,” Aymatth2. [Source](https://commons.wikimedia.org/wiki/File:Penca_beach,_Guanacaste,_Costa_Rica.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - `santa-rosa.webp` — “Santa Rosa National Park,” Geoff Gallice. [Source](https://commons.wikimedia.org/wiki/File:Santa_Rosa_National_Park.jpg). [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 - `spider-monkey.webp` — “Central American spider monkey - Rincón de la Vieja National Park,” Panegyrics of Granovetter. [Source](https://commons.wikimedia.org/wiki/File:Central_American_spider_monkey_-_Rinc%C3%B3n_de_la_Vieja_National_Park_(52514498039).jpg). [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- `monteverde.webp` — “Monteverde Cloud Forest 01,” Cephas. [Source](https://commons.wikimedia.org/wiki/File:Monteverde_Cloud_Forest_01.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and responsively cropped.
+- `manuel-antonio.webp` — “Manuel Antonio beach, Costa Rica,” Steve Knight. [Source](https://commons.wikimedia.org/wiki/File:Manuel_Antonio_beach,_Costa_Rica.jpg). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resized and responsively cropped.
 
 The social preview image `og-ridge-to-reef.webp` is a composite derivative of `steamy-stream.webp` and `tamarindo.webp`; each source remains governed by its license above. Share-alike components remain available under the applicable CC BY-SA license.
 
