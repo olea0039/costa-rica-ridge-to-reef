@@ -177,7 +177,7 @@ async function inspectViewport(browser, baseUrl, viewport, name) {
     assert(balanceState.pressed === 'true', 'Balance picker did not become pressed', failures);
     assert(balanceState.selected === 'balance', `Wrong selected card: ${balanceState.selected}`, failures);
     assert(balanceState.label === 'Ficus + Shana', `Wrong budget label: ${balanceState.label}`, failures);
-    assert(balanceState.high === '$5,800', `Wrong high budget: ${balanceState.high}`, failures);
+    assert(balanceState.high === '$5,900', `Wrong high budget: ${balanceState.high}`, failures);
     assert(balanceState.hotel === '≈ $2,626', `Wrong hotel subtotal: ${balanceState.hotel}`, failures);
 
     await page.locator('.picker[data-option="splurge"]').focus();

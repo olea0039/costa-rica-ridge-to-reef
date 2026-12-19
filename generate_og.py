@@ -39,7 +39,7 @@ draw.text((68, 175), "Cloud forest first.", font=newsreader, fill="#ffffff")
 draw.text((68, 268), "Wild Pacific after.", font=newsreader_italic_like, fill="#d4d86a")
 draw.line((72, 421, 633, 421), fill=(242, 239, 232, 145), width=2)
 draw.text((72, 452), "FEB 4–11, 2027", font=archivo, fill="#ffffff")
-draw.text((72, 492), "Three nights high. Four nights wild.", font=archivo, fill=(255, 255, 255, 206))
+draw.text((72, 492), "Coffee below. Zipline above. Wild Pacific after.", font=archivo, fill=(255, 255, 255, 206))
 
 out = IMAGES / "og-ridge-to-reef.webp"
 canvas.convert("RGB").save(out, "WEBP", quality=88, method=6)

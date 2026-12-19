@@ -31,20 +31,20 @@
   const budgets = {
     value: {
       label: 'Country Lodge + Shana',
-      low: '$4,500',
-      high: '$5,000',
+      low: '$4,600',
+      high: '$5,100',
       hotel: '≈ $1,762'
     },
     balance: {
       label: 'Ficus + Shana',
-      low: '$5,300',
-      high: '$5,800',
+      low: '$5,400',
+      high: '$5,900',
       hotel: '≈ $2,626'
     },
     splurge: {
       label: 'Ficus + Sí Como No',
       low: '$6,500',
-      high: '$6,900',
+      high: '$7,100',
       hotel: '≈ $3,741'
     }
   };
