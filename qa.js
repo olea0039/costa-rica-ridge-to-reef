@@ -176,9 +176,9 @@ async function inspectViewport(browser, baseUrl, viewport, name) {
     }));
     assert(balanceState.pressed === 'true', 'Balance picker did not become pressed', failures);
     assert(balanceState.selected === 'balance', `Wrong selected card: ${balanceState.selected}`, failures);
-    assert(balanceState.label === 'El Mangroove ending', `Wrong budget label: ${balanceState.label}`, failures);
-    assert(balanceState.high === '$5,400', `Wrong high budget: ${balanceState.high}`, failures);
-    assert(balanceState.hotel === '≈ $2,347', `Wrong hotel subtotal: ${balanceState.hotel}`, failures);
+    assert(balanceState.label === 'Ficus + Shana', `Wrong budget label: ${balanceState.label}`, failures);
+    assert(balanceState.high === '$5,800', `Wrong high budget: ${balanceState.high}`, failures);
+    assert(balanceState.hotel === '≈ $2,626', `Wrong hotel subtotal: ${balanceState.hotel}`, failures);
 
     await page.locator('.picker[data-option="splurge"]').focus();
     await page.keyboard.press('Enter');
@@ -189,7 +189,7 @@ async function inspectViewport(browser, baseUrl, viewport, name) {
     }));
     assert(splurgeState.pressed === 'true', 'Splurge picker is not keyboard-operable', failures);
     assert(splurgeState.selected === 'splurge', `Keyboard selection chose ${splurgeState.selected}`, failures);
-    assert(splurgeState.label === 'W Costa Rica ending', `Wrong keyboard-updated label: ${splurgeState.label}`, failures);
+    assert(splurgeState.label === 'Ficus + Sí Como No', `Wrong keyboard-updated label: ${splurgeState.label}`, failures);
   }
 
   assert(consoleErrors.length === 0, `Console errors: ${consoleErrors.join(' | ')}`, failures);

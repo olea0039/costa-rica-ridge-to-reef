@@ -30,25 +30,22 @@
 
   const budgets = {
     value: {
-      label: 'Occidental ending',
-      low: '$4,200',
-      high: '$4,700',
-      hotel: '≈ $1,634',
-      flex: '$800–1,300'
+      label: 'Country Lodge + Shana',
+      low: '$4,500',
+      high: '$5,000',
+      hotel: '≈ $1,762'
     },
     balance: {
-      label: 'El Mangroove ending',
-      low: '$4,900',
-      high: '$5,400',
-      hotel: '≈ $2,347',
-      flex: '$800–1,300'
+      label: 'Ficus + Shana',
+      low: '$5,300',
+      high: '$5,800',
+      hotel: '≈ $2,626'
     },
     splurge: {
-      label: 'W Costa Rica ending',
-      low: '$5,600',
-      high: '$6,100',
-      hotel: '≈ $2,985',
-      flex: '$800–1,300'
+      label: 'Ficus + Sí Como No',
+      low: '$6,500',
+      high: '$6,900',
+      hotel: '≈ $3,741'
     }
   };
 
@@ -58,7 +55,6 @@
   const budgetLow = document.querySelector('[data-budget-low]');
   const budgetHigh = document.querySelector('[data-budget-high]');
   const hotelCost = document.querySelector('[data-hotel-cost]');
-  const flexCost = document.querySelector('[data-flex-cost]');
 
   const selectOption = (option) => {
     const budget = budgets[option];
@@ -78,7 +74,6 @@
     if (budgetLow) budgetLow.textContent = budget.low;
     if (budgetHigh) budgetHigh.textContent = budget.high;
     if (hotelCost) hotelCost.textContent = budget.hotel;
-    if (flexCost) flexCost.textContent = budget.flex;
   };
 
   pickers.forEach((picker) => {
